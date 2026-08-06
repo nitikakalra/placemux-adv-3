@@ -1,0 +1,14 @@
+{
+    "model_name": "retrained_model.joblib",
+    "samples_profiled": 100,
+    "mean_latency_ms": 7.7465,
+    "median_latency_ms": 7.2001,
+    "p90_latency_ms": 7.7956,
+    "p95_latency_ms": 8.3105,
+    "p99_latency_ms": 11.6087,
+    "minimum_latency_ms": 6.8283,
+    "maximum_latency_ms": 47.2851,
+    "total_pipeline_time_ms": 3550.7856,
+    "latency_slo_ms": 100,
+    "slo_status": "PASS"
+}

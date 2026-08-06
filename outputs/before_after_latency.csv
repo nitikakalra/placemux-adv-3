@@ -1,0 +1,6 @@
+Metric,Before (ms),After (ms)
+Mean Latency,7.7465,0.3065
+Median Latency,7.2001,0.3065
+P90 Latency,7.7956,0.3065
+P95 Latency,8.3105,0.3065
+P99 Latency,11.6087,0.3065

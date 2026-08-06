@@ -1,0 +1,25 @@
+{
+    "student_id": 8761,
+    "job_id": 561,
+    "prediction": "Recommended",
+    "match_score": 0.91,
+    "top_features": [
+        {
+            "feature": "skill_match_score",
+            "importance": 0.47
+        },
+        {
+            "feature": "tfidf_similarity",
+            "importance": 0.28
+        },
+        {
+            "feature": "category_score",
+            "importance": 0.15
+        },
+        {
+            "feature": "experience_score",
+            "importance": 0.1
+        }
+    ],
+    "plain_english_reason": "The recommendation was primarily driven by strong skill similarity, high resume-job text similarity, and a matching job category."
+}

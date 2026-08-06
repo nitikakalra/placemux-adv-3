@@ -1,0 +1,5 @@
+Stage,Latency (ms)
+Load Resume Dataset,785.5911
+Load Job Dataset,67.892
+Load Model,1898.6014
+Average Inference,7.7465

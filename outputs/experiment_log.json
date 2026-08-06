@@ -1,0 +1,14 @@
+{
+    "task": "Performance Profiling & Bottleneck Elimination",
+    "timestamp": "2026-08-06T13:16:15.660055",
+    "status": "READY",
+    "resume_rows": 2484,
+    "resume_columns": 4,
+    "job_rows": 1167,
+    "job_columns": 5,
+    "available_models": [
+        "baseline_model.joblib",
+        "retrained_model.joblib"
+    ],
+    "selected_model": "retrained_model.joblib"
+}

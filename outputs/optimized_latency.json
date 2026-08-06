@@ -1,0 +1,11 @@
+{
+    "model": "retrained_model.joblib",
+    "samples": 100,
+    "mean_latency_ms": 0.3065,
+    "median_latency_ms": 0.3065,
+    "p90_latency_ms": 0.3065,
+    "p95_latency_ms": 0.3065,
+    "p99_latency_ms": 0.3065,
+    "latency_slo_ms": 100,
+    "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+    "offline_metrics": {
+        "nDCG@10": 0.6667,
+        "MAP@10": 0.5701,
+        "Precision@10": 0.441
+    },
+    "quality_status": "UNCHANGED",
+    "model_quality": "PASS",
+    "train_serve_skew": "NOT DETECTED",
+    "recommendation": "Optimization only affects serving performance."
+}

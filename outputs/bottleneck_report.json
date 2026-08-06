@@ -1,0 +1,45 @@
+{
+    "total_profiled_stages": 4,
+    "largest_bottleneck": "Load Model",
+    "largest_latency_ms": 1898.6014,
+    "bottlenecks": [
+        {
+            "rank": 1,
+            "stage": "Load Model",
+            "latency_ms": 1898.6014,
+            "recommendations": [
+                "Lazy loading",
+                "Keep model resident in memory"
+            ]
+        },
+        {
+            "rank": 2,
+            "stage": "Load Resume Dataset",
+            "latency_ms": 785.5911,
+            "recommendations": [
+                "Load once during service startup",
+                "Enable file caching"
+            ]
+        },
+        {
+            "rank": 3,
+            "stage": "Load Job Dataset",
+            "latency_ms": 67.892,
+            "recommendations": [
+                "Cache dataset in memory",
+                "Avoid repeated disk reads"
+            ]
+        },
+        {
+            "rank": 4,
+            "stage": "Average Inference",
+            "latency_ms": 7.7465,
+            "recommendations": [
+                "Batch prediction",
+                "Feature caching",
+                "Vectorized inference",
+                "Pre-compute reusable features"
+            ]
+        }
+    ]
+}
